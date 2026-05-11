@@ -1,0 +1,7 @@
+.vs/
+bin/
+obj/
+*.zip
+*.rar
+Login.zip
+Login.rar
